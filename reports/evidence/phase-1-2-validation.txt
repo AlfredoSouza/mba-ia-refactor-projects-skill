@@ -1,0 +1,20 @@
+PHASE 1/2 VALIDATION — 2026-11-27
+Tool: OpenAI Codex, current conversation; no independent CLI agent or parallel agent.
+Base: 6d1ce6248c3e956801010a89d8bdaab48029bf30
+Runtime: Python 3.12.14; Node.js v24.22.3.
+
+Official skill validator: quick_validate.py validate_skill, invoked through runpy.
+Dependency PyYAML 6.0.4 installed in auxiliary folder outside this repository.
+Captured result from actual validation (exit code 0):
+('code-smells-project', (True, 'Skill is valid!'))
+('ecommerce-api-legacy', (True, 'Skill is valid!'))
+('task-manager-api', (True, 'Skill is valid!'))
+
+Command: python -X utf8 scripts/verify-audit-artifacts.py --pre-refactor
+PASS code-smells-project: 4 sources / 780 lines / 12 findings; identical skill; references valid
+PASS ecommerce-api-legacy: 3 sources / 180 lines / 12 findings; identical skill; references valid
+PASS task-manager-api: 15 sources / 1158 lines / 13 findings; identical skill; references valid
+PASS total: 37 findings; 14 catalogue patterns; 14 transformations; 3 identical skill copies
+PASS pre-refactor: all original application sources unchanged
+Scope: artifact consistency only; no application boot or endpoint tests executed
+Exit code: 0

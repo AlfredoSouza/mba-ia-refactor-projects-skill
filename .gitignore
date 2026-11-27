@@ -10,3 +10,9 @@ venv/
 # SQLite
 *.db
 instance/
+
+# Isolated verification environments
+.runtime/
+.baseline/
+.pytest_cache/
+coverage/

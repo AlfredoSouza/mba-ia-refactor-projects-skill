@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "python": "3.12.14",
+  "node": "v24.22.3",
+  "base_commit": "6d1ce6248c3e956801010a89d8bdaab48029bf30",
+  "http_contracts": {
+    "project-1": 19,
+    "project-2": 3,
+    "project-3": 22
+  },
+  "regression_tests": {
+    "project-1": 8,
+    "project-2": 8,
+    "project-3": 9
+  },
+  "steps": [
+    {
+      "step": "baseline-project-1",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/check-python.py",
+        "--project",
+        "1",
+        "--baseline"
+      ],
+      "exit_code": 0,
+      "log": "baseline-project-1.log"
+    },
+    {
+      "step": "http-project-1",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/check-python.py",
+        "--project",
+        "1"
+      ],
+      "exit_code": 0,
+      "log": "http-project-1.log"
+    },
+    {
+      "step": "baseline-project-3",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/check-python.py",
+        "--project",
+        "3",
+        "--baseline"
+      ],
+      "exit_code": 0,
+      "log": "baseline-project-3.log"
+    },
+    {
+      "step": "http-project-3",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/check-python.py",
+        "--project",
+        "3"
+      ],
+      "exit_code": 0,
+      "log": "http-project-3.log"
+    },
+    {
+      "step": "baseline-project-2",
+      "command": [
+        "node",
+        "scripts/check-node.cjs",
+        "--baseline"
+      ],
+      "exit_code": 0,
+      "log": "baseline-project-2.log"
+    },
+    {
+      "step": "http-project-2",
+      "command": [
+        "node",
+        "scripts/check-node.cjs"
+      ],
+      "exit_code": 0,
+      "log": "http-project-2.log"
+    },
+    {
+      "step": "regressions-project-1",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/run-python-tests.py",
+        "--project",
+        "1"
+      ],
+      "exit_code": 0,
+      "log": "regressions-project-1.log"
+    },
+    {
+      "step": "regressions-project-2",
+      "command": [
+        "node",
+        "--test",
+        "ecommerce-api-legacy/test/regressions.test.cjs"
+      ],
+      "exit_code": 0,
+      "log": "regressions-project-2.log"
+    },
+    {
+      "step": "regressions-project-3",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/run-python-tests.py",
+        "--project",
+        "3"
+      ],
+      "exit_code": 0,
+      "log": "regressions-project-3.log"
+    },
+    {
+      "step": "audit-artifacts",
+      "command": [
+        "python",
+        "-X",
+        "utf8",
+        "scripts/verify-audit-artifacts.py"
+      ],
+      "exit_code": 0,
+      "log": "audit-artifacts.log"
+    }
+  ],
+  "scope": "Real loopback HTTP, temporary SQLite, synthetic credentials, no external payment/SMTP"
+}

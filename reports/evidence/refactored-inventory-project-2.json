@@ -1,0 +1,96 @@
+{
+  "source_files": 15,
+  "physical_lines": 393,
+  "files": [
+    {
+      "path": "src/adapters/passwords.js",
+      "lines": 16,
+      "empty": false,
+      "sha256": "8310973b59e01bc03ab5526c520b112ac4831abad881dd92db90a63065058121"
+    },
+    {
+      "path": "src/adapters/paymentSimulator.js",
+      "lines": 3,
+      "empty": false,
+      "sha256": "aae4d3268b807cd747bc24db13458c8316afeb13062690718668746f778e407b"
+    },
+    {
+      "path": "src/app.js",
+      "lines": 31,
+      "empty": false,
+      "sha256": "ba0a91fd753870cb724510e0fab7a6d8e963dffef154c32d72a71f60366b495c"
+    },
+    {
+      "path": "src/config/settings.js",
+      "lines": 19,
+      "empty": false,
+      "sha256": "3f64324ff15ef6f1c21cf58dfe9bd22f876cf65e9c9dc5bb698e66e75c2ddf32"
+    },
+    {
+      "path": "src/controllers/index.js",
+      "lines": 8,
+      "empty": false,
+      "sha256": "ae579107b1922612f0df6cd3f137425ac2f77d7797a81c0256224bf3ffdf61fb"
+    },
+    {
+      "path": "src/database/index.js",
+      "lines": 60,
+      "empty": false,
+      "sha256": "7e37f375b1094400629f580434c457c99a93bdc8780ac587e432b7bcd8fd92e2"
+    },
+    {
+      "path": "src/middlewares/auth.js",
+      "lines": 12,
+      "empty": false,
+      "sha256": "65282c7411a097692c1e0fa9a8d7ad8e111242a111fb9f5c5acf216232381c91"
+    },
+    {
+      "path": "src/middlewares/errors.js",
+      "lines": 11,
+      "empty": false,
+      "sha256": "c8b0545309932816f5c5b313e4faadb9627f1818047109e67d931524211435a2"
+    },
+    {
+      "path": "src/models/repositories.js",
+      "lines": 19,
+      "empty": false,
+      "sha256": "dd80515d0107b951d2fad622163566251017fe5cffe29475e74323aebef12342"
+    },
+    {
+      "path": "src/routes/index.js",
+      "lines": 11,
+      "empty": false,
+      "sha256": "6e3fdeb08f293efcb4f58e23ef16d3fbbfa9087d572b8055e69426332f4735d4"
+    },
+    {
+      "path": "src/server.js",
+      "lines": 13,
+      "empty": false,
+      "sha256": "ec505cd2b41e0dce336f8d4d424c7ca48fab68475b1f281fcdbe26fb313681db"
+    },
+    {
+      "path": "src/services/checkout.js",
+      "lines": 36,
+      "empty": false,
+      "sha256": "e379be1677495ef64940d6c00273de5a55d43fec5558d14937b62c8f89b6b9d6"
+    },
+    {
+      "path": "src/services/financial.js",
+      "lines": 17,
+      "empty": false,
+      "sha256": "833c49746b1a5943df67f0d0fafb010d624da2aa75697fbd98c60b9a7a253dbe"
+    },
+    {
+      "path": "src/services/users.js",
+      "lines": 15,
+      "empty": false,
+      "sha256": "6aa3de972d1aac92370a3c8e27748d658fd367116f124a1e88f3c25f6fa66e5e"
+    },
+    {
+      "path": "test/regressions.test.cjs",
+      "lines": 122,
+      "empty": false,
+      "sha256": "cc9ec383efb14f82e70e0abdf66ff02a24e3dc42d47cfa554a6f6d798b05495b"
+    }
+  ]
+}

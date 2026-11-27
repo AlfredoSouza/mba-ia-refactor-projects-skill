@@ -1,0 +1,32 @@
+{
+  "project": "code-smells-project",
+  "base_commit": "6d1ce6248c3e956801010a89d8bdaab48029bf30",
+  "source_files": 4,
+  "physical_lines": 780,
+  "files": [
+    {
+      "path": "app.py",
+      "lines": 88,
+      "empty": false,
+      "sha256": "b106b109bf2d2114a23cfa2be91f4654781a75239350fc64844217ba7e394ee6"
+    },
+    {
+      "path": "controllers.py",
+      "lines": 292,
+      "empty": false,
+      "sha256": "edff36072f19b4b8e471bf6aa35cca0ffaa09495636a7d9bcc807447bb7eefd6"
+    },
+    {
+      "path": "database.py",
+      "lines": 86,
+      "empty": false,
+      "sha256": "2327fd05c963f243c86182287141d264f2960ff8c8a3512cb95ef13cf91fd4d7"
+    },
+    {
+      "path": "models.py",
+      "lines": 314,
+      "empty": false,
+      "sha256": "6ade3bca1638a7a3a26c565d3dd34f0eb4f34db2615e57315bb5373c4789f111"
+    }
+  ]
+}

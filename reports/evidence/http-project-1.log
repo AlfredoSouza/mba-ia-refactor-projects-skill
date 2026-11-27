@@ -1,0 +1,5 @@
+Command: python -X utf8 scripts/check-python.py --project 1
+PASS code-smells-project: 19 contracts over real HTTP; 21 characterized requests; mode=refactored
+PASS normalized public responses match original; approved admin-query change validated separately
+
+Exit code: 0

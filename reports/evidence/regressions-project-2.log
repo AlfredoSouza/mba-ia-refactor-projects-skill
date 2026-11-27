@@ -1,0 +1,19 @@
+Command: node --test ecommerce-api-legacy/test/regressions.test.cjs
+✔ admin authorization, linked deletion and missing IDs (174.9293ms)
+✔ typed validation and denied payments have no writes (113.4451ms)
+✔ salted password and existing-user identity validation (455.0302ms)
+✔ payment and audit failures rollback all writes; recovery succeeds (283.3835ms)
+✔ concurrent requests serialize whole transactions (211.5981ms)
+✔ financial report uses one query independent of enrollments (209.0894ms)
+✔ logs exclude payment and password fields; DB errors are centralized (155.0568ms)
+✔ separate apps have separate state and startup requires a credential (221.3701ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2245.8964
+
+Exit code: 0

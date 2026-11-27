@@ -1,0 +1,26 @@
+{
+  "project": "ecommerce-api-legacy",
+  "base_commit": "6d1ce6248c3e956801010a89d8bdaab48029bf30",
+  "source_files": 3,
+  "physical_lines": 180,
+  "files": [
+    {
+      "path": "src/app.js",
+      "lines": 14,
+      "empty": false,
+      "sha256": "bf2c87f0ad5604772058c5a9cb758841d2df5c314b7b644bbf4a3c8c75474fc3"
+    },
+    {
+      "path": "src/AppManager.js",
+      "lines": 141,
+      "empty": false,
+      "sha256": "5906937cfd56420a25b42abcead09f520bbf133030c7b1f816b0b374501cea36"
+    },
+    {
+      "path": "src/utils.js",
+      "lines": 25,
+      "empty": false,
+      "sha256": "0739b7facd3bdee5cb0e70c0e8fc00b220a2d9151c0cef9512d1a26d994a4390"
+    }
+  ]
+}

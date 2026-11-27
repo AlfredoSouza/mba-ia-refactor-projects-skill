@@ -1,0 +1,192 @@
+{
+  "source_files": 31,
+  "physical_lines": 1138,
+  "files": [
+    {
+      "path": "app.py",
+      "lines": 65,
+      "empty": false,
+      "sha256": "72e306ce05ffa6d9571e9893f4182a4c93f2a115124afe855de8895b26acad52"
+    },
+    {
+      "path": "config.py",
+      "lines": 8,
+      "empty": false,
+      "sha256": "10faf29dbe5b174057ffd93f8e8a1ba6ac71a296575f8fe17cfd0102d790ed44"
+    },
+    {
+      "path": "controllers/__init__.py",
+      "lines": 0,
+      "empty": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "controllers/reports.py",
+      "lines": 26,
+      "empty": false,
+      "sha256": "17b9f7aff6428ab559c8df5b4972e101627fd5d3a62ff3c3dd28da0a63c7da73"
+    },
+    {
+      "path": "controllers/tasks.py",
+      "lines": 31,
+      "empty": false,
+      "sha256": "5787a04cbf4c9dc5b00207a4fa198cb31f39f3b03a24fd766b6112fee45216de"
+    },
+    {
+      "path": "controllers/users.py",
+      "lines": 27,
+      "empty": false,
+      "sha256": "6920dc95b4815b7bd11f0c01e1a4f2313c3be035c56ae22d29b0e4e482bb28a2"
+    },
+    {
+      "path": "database.py",
+      "lines": 14,
+      "empty": false,
+      "sha256": "5c3724e9054c5d02800da8d9ba7fa0f17b1b52340c725303b01e7429edfc5cc1"
+    },
+    {
+      "path": "domain.py",
+      "lines": 22,
+      "empty": false,
+      "sha256": "ff68b902f871e863e1d71739ae9e7c097974da21ffe0f53d7820f335659d52a7"
+    },
+    {
+      "path": "errors.py",
+      "lines": 31,
+      "empty": false,
+      "sha256": "538ee310927114c8f90e7f9ba0b039d5257c441ffcb7938bc4ae7f2832df8924"
+    },
+    {
+      "path": "models/__init__.py",
+      "lines": 3,
+      "empty": false,
+      "sha256": "89d61649a4486ec71bbf6292b34a39bf204490005a0672d9bd6329ecba2cb1ed"
+    },
+    {
+      "path": "models/category.py",
+      "lines": 15,
+      "empty": false,
+      "sha256": "a291888402dbbdf82fb474e0e728e0f8de6288be39b95f0c85f7bf9f92f89f8d"
+    },
+    {
+      "path": "models/task.py",
+      "lines": 32,
+      "empty": false,
+      "sha256": "79ef8a21f84e414971b7eea212b5f7e7ca4ac2642abece284b39bb094b3768b5"
+    },
+    {
+      "path": "models/user.py",
+      "lines": 41,
+      "empty": false,
+      "sha256": "672c84d526a02163046aa99b6890a4c89e2fb49628f91b5ac1ee843913c85afe"
+    },
+    {
+      "path": "routes/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "routes/report_routes.py",
+      "lines": 35,
+      "empty": false,
+      "sha256": "f2997cb2c467a9368d2db11f6f39aa9bef1139412d72971bb8ffb688a58c3714"
+    },
+    {
+      "path": "routes/security.py",
+      "lines": 21,
+      "empty": false,
+      "sha256": "01b0547abbfc5217779004e02166b254f382f4ad18fdf69064c3719075a756cc"
+    },
+    {
+      "path": "routes/task_routes.py",
+      "lines": 40,
+      "empty": false,
+      "sha256": "203ca6b8c25070ca4aa760b86a123424adcd7e13e1017f2b7354d754cf5538c1"
+    },
+    {
+      "path": "routes/user_routes.py",
+      "lines": 40,
+      "empty": false,
+      "sha256": "e0275876f8c91a06e28e11004a5878c121a518ba54a1d9d8ff4f9f2039fdb85b"
+    },
+    {
+      "path": "seed.py",
+      "lines": 26,
+      "empty": false,
+      "sha256": "6bfe0418156febcd83fc45c2b2d6596eff1bde900c437d85916179088c13b6a8"
+    },
+    {
+      "path": "serializers/__init__.py",
+      "lines": 32,
+      "empty": false,
+      "sha256": "c638945946557e70a632dd72dc73f18c9488b4a17ba9be06503fc9e3b2239c67"
+    },
+    {
+      "path": "services/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "services/auth.py",
+      "lines": 51,
+      "empty": false,
+      "sha256": "66183cf627b7fa3d4021ba951dba732c295f3938e8ae5e7b758e3a47990f7378"
+    },
+    {
+      "path": "services/categories.py",
+      "lines": 39,
+      "empty": false,
+      "sha256": "a73246fe9c8dcabfd4645ce7fe317c275b83c541b85e414006e1e659c4957254"
+    },
+    {
+      "path": "services/notification_service.py",
+      "lines": 24,
+      "empty": false,
+      "sha256": "59802ff76638f44997f264f043f55c9a48fc98899cc5211e74a6e24eed36aee5"
+    },
+    {
+      "path": "services/reports.py",
+      "lines": 56,
+      "empty": false,
+      "sha256": "d4aae746d848562786886177604ae15f4f411f906abf488a0057f5c561c9b7de"
+    },
+    {
+      "path": "services/tasks.py",
+      "lines": 74,
+      "empty": false,
+      "sha256": "aaa258f5591692d8c8823ee368b017ee3afbd2a62ad9c777c33f9d26f9efc55d"
+    },
+    {
+      "path": "services/users.py",
+      "lines": 58,
+      "empty": false,
+      "sha256": "6866e73b599ec7a7a74d9e30217167d18d5de8e18176d5262c10459f005b8128"
+    },
+    {
+      "path": "tests/test_regressions.py",
+      "lines": 216,
+      "empty": false,
+      "sha256": "fe4caff7f05516844b07e4b035fbae76166716248669a2cf038557d26024b508"
+    },
+    {
+      "path": "utils/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "utils/helpers.py",
+      "lines": 6,
+      "empty": false,
+      "sha256": "ce69a1085a193d364de999c458eb610db74ef1fe5ec4e2b7a65eb7ff4a4b21af"
+    },
+    {
+      "path": "validators/__init__.py",
+      "lines": 102,
+      "empty": false,
+      "sha256": "bdf60e22ee4d6972348b7542e40b9729bb2a00a3e5da74db7ad3c7ce60ec0f27"
+    }
+  ]
+}

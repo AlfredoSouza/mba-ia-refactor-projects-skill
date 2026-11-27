@@ -1,0 +1,441 @@
+{
+  "project": "task-manager-api",
+  "mode": "refactored",
+  "boot": "real HTTP on loopback",
+  "contracts": 22,
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/",
+      "status": 200,
+      "response": {
+        "message": "Task Manager API",
+        "version": "1.0"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/login",
+      "status": 200,
+      "response": {
+        "message": "Login realizado com sucesso",
+        "user": {
+          "active": true,
+          "created_at": "<clock>",
+          "email": "admin@example.test",
+          "id": 1,
+          "name": "Test Admin",
+          "role": "admin"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/health",
+      "status": 200,
+      "response": {
+        "status": "ok",
+        "timestamp": "<clock>"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/users",
+      "status": 201,
+      "response": {
+        "active": true,
+        "created_at": "<clock>",
+        "email": "user@example.test",
+        "id": 2,
+        "name": "Test User",
+        "role": "user"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/categories",
+      "status": 201,
+      "response": {
+        "color": "#123456",
+        "created_at": "<clock>",
+        "description": "Tasks",
+        "id": 1,
+        "name": "Work"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/tasks",
+      "status": 201,
+      "response": {
+        "category_id": 1,
+        "created_at": "<clock>",
+        "description": "Behavior",
+        "due_date": "2000-01-01 00:00:00",
+        "id": 1,
+        "priority": 2,
+        "status": "pending",
+        "tags": [
+          "test",
+          "mvc"
+        ],
+        "title": "Test task",
+        "updated_at": "<clock>",
+        "user_id": 2
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/tasks",
+      "status": 200,
+      "response": [
+        {
+          "category_id": 1,
+          "category_name": "Work",
+          "created_at": "<clock>",
+          "description": "Behavior",
+          "due_date": "2000-01-01 00:00:00",
+          "id": 1,
+          "overdue": true,
+          "priority": 2,
+          "status": "pending",
+          "tags": [
+            "test",
+            "mvc"
+          ],
+          "title": "Test task",
+          "updated_at": "<clock>",
+          "user_id": 2,
+          "user_name": "Test User"
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/1",
+      "status": 200,
+      "response": {
+        "category_id": 1,
+        "created_at": "<clock>",
+        "description": "Behavior",
+        "due_date": "2000-01-01 00:00:00",
+        "id": 1,
+        "overdue": true,
+        "priority": 2,
+        "status": "pending",
+        "tags": [
+          "test",
+          "mvc"
+        ],
+        "title": "Test task",
+        "updated_at": "<clock>",
+        "user_id": 2
+      }
+    },
+    {
+      "method": "PUT",
+      "path": "/tasks/1",
+      "status": 200,
+      "response": {
+        "category_id": 1,
+        "created_at": "<clock>",
+        "description": "Behavior",
+        "due_date": "2000-01-01 00:00:00",
+        "id": 1,
+        "priority": 2,
+        "status": "done",
+        "tags": [
+          "test",
+          "mvc"
+        ],
+        "title": "Updated task",
+        "updated_at": "<clock>",
+        "user_id": 2
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/search?q=Updated&priority=2",
+      "status": 200,
+      "response": [
+        {
+          "category_id": 1,
+          "created_at": "<clock>",
+          "description": "Behavior",
+          "due_date": "2000-01-01 00:00:00",
+          "id": 1,
+          "priority": 2,
+          "status": "done",
+          "tags": [
+            "test",
+            "mvc"
+          ],
+          "title": "Updated task",
+          "updated_at": "<clock>",
+          "user_id": 2
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/stats",
+      "status": 200,
+      "response": {
+        "cancelled": 0,
+        "completion_rate": 100.0,
+        "done": 1,
+        "in_progress": 0,
+        "overdue": 0,
+        "pending": 0,
+        "total": 1
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/users",
+      "status": 200,
+      "response": [
+        {
+          "active": true,
+          "created_at": "<clock>",
+          "email": "admin@example.test",
+          "id": 1,
+          "name": "Test Admin",
+          "role": "admin",
+          "task_count": 0
+        },
+        {
+          "active": true,
+          "created_at": "<clock>",
+          "email": "user@example.test",
+          "id": 2,
+          "name": "Test User",
+          "role": "user",
+          "task_count": 1
+        }
+      ]
+    },
+    {
+      "method": "GET",
+      "path": "/users/2",
+      "status": 200,
+      "response": {
+        "active": true,
+        "created_at": "<clock>",
+        "email": "user@example.test",
+        "id": 2,
+        "name": "Test User",
+        "role": "user",
+        "tasks": [
+          {
+            "category_id": 1,
+            "created_at": "<clock>",
+            "description": "Behavior",
+            "due_date": "2000-01-01 00:00:00",
+            "id": 1,
+            "priority": 2,
+            "status": "done",
+            "tags": [
+              "test",
+              "mvc"
+            ],
+            "title": "Updated task",
+            "updated_at": "<clock>",
+            "user_id": 2
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/users/2/tasks",
+      "status": 200,
+      "response": [
+        {
+          "created_at": "<clock>",
+          "description": "Behavior",
+          "due_date": "2000-01-01 00:00:00",
+          "id": 1,
+          "overdue": false,
+          "priority": 2,
+          "status": "done",
+          "title": "Updated task"
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/users/2",
+      "status": 200,
+      "response": {
+        "active": true,
+        "created_at": "<clock>",
+        "email": "user@example.test",
+        "id": 2,
+        "name": "Updated User",
+        "role": "user"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/reports/summary",
+      "status": 200,
+      "response": {
+        "generated_at": "<clock>",
+        "overdue": {
+          "count": 0,
+          "tasks": []
+        },
+        "overview": {
+          "total_categories": 1,
+          "total_tasks": 1,
+          "total_users": 2
+        },
+        "recent_activity": {
+          "tasks_completed_last_7_days": 1,
+          "tasks_created_last_7_days": 1
+        },
+        "tasks_by_priority": {
+          "critical": 0,
+          "high": 1,
+          "low": 0,
+          "medium": 0,
+          "minimal": 0
+        },
+        "tasks_by_status": {
+          "cancelled": 0,
+          "done": 1,
+          "in_progress": 0,
+          "pending": 0
+        },
+        "user_productivity": [
+          {
+            "completed_tasks": 0,
+            "completion_rate": 0,
+            "total_tasks": 0,
+            "user_id": 1,
+            "user_name": "Test Admin"
+          },
+          {
+            "completed_tasks": 1,
+            "completion_rate": 100.0,
+            "total_tasks": 1,
+            "user_id": 2,
+            "user_name": "Updated User"
+          }
+        ]
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/reports/user/2",
+      "status": 200,
+      "response": {
+        "statistics": {
+          "cancelled": 0,
+          "completion_rate": 100.0,
+          "done": 1,
+          "high_priority": 1,
+          "in_progress": 0,
+          "overdue": 0,
+          "pending": 0,
+          "total_tasks": 1
+        },
+        "user": {
+          "email": "user@example.test",
+          "id": 2,
+          "name": "Updated User"
+        }
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/categories",
+      "status": 200,
+      "response": [
+        {
+          "color": "#123456",
+          "created_at": "<clock>",
+          "description": "Tasks",
+          "id": 1,
+          "name": "Work",
+          "task_count": 1
+        }
+      ]
+    },
+    {
+      "method": "PUT",
+      "path": "/categories/1",
+      "status": 200,
+      "response": {
+        "color": "#123456",
+        "created_at": "<clock>",
+        "description": "Tasks",
+        "id": 1,
+        "name": "Updated Category"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/999999",
+      "status": 404,
+      "response": {
+        "error": "Task não encontrada"
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/login",
+      "status": 401,
+      "response": {
+        "error": "Credenciais inválidas"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/categories/1",
+      "status": 200,
+      "response": {
+        "message": "Categoria deletada"
+      }
+    },
+    {
+      "method": "GET",
+      "path": "/tasks/1",
+      "status": 200,
+      "response": {
+        "category_id": null,
+        "created_at": "<clock>",
+        "description": "Behavior",
+        "due_date": "2000-01-01 00:00:00",
+        "id": 1,
+        "overdue": false,
+        "priority": 2,
+        "status": "done",
+        "tags": [
+          "test",
+          "mvc"
+        ],
+        "title": "Updated task",
+        "updated_at": "<clock>",
+        "user_id": 2
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/tasks/1",
+      "status": 200,
+      "response": {
+        "message": "Task deletada com sucesso"
+      }
+    },
+    {
+      "method": "DELETE",
+      "path": "/users/2",
+      "status": 200,
+      "response": {
+        "message": "Usuário deletado com sucesso"
+      }
+    }
+  ]
+}

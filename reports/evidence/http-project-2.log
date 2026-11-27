@@ -1,0 +1,4 @@
+Command: node scripts/check-node.cjs
+PASS ecommerce-api-legacy: 3 contracts over real HTTP; 4 characterized responses; deletion DB effect verified; mode=refactored
+
+Exit code: 0

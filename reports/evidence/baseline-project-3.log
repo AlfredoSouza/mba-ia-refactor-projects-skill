@@ -1,0 +1,4 @@
+Command: python -X utf8 scripts/check-python.py --project 3 --baseline
+PASS task-manager-api: 22 contracts over real HTTP; 25 characterized requests; mode=baseline
+
+Exit code: 0

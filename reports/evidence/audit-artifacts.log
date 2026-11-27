@@ -1,0 +1,8 @@
+Command: python -X utf8 scripts/verify-audit-artifacts.py
+PASS code-smells-project: 4 sources / 780 lines / 12 findings; identical skill; references valid
+PASS ecommerce-api-legacy: 3 sources / 180 lines / 12 findings; identical skill; references valid
+PASS task-manager-api: 15 sources / 1158 lines / 13 findings; identical skill; references valid
+PASS total: 37 findings; 14 catalogue patterns; 14 transformations; 3 identical skill copies
+Scope: artifact consistency only; no application boot or endpoint tests executed
+
+Exit code: 0

@@ -1,0 +1,144 @@
+{
+  "source_files": 23,
+  "physical_lines": 797,
+  "files": [
+    {
+      "path": "app.py",
+      "lines": 41,
+      "empty": false,
+      "sha256": "7d5ea1c9a1172b95e454da38da07b85c88644fe150da9c9bfb82a44b8504fb63"
+    },
+    {
+      "path": "config.py",
+      "lines": 14,
+      "empty": false,
+      "sha256": "50170e45f8753ab8623f347f9e22da9511d5e11bf5a364f42660d04f7f582a46"
+    },
+    {
+      "path": "controllers/__init__.py",
+      "lines": 0,
+      "empty": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "controllers/admin.py",
+      "lines": 24,
+      "empty": false,
+      "sha256": "5b283a0f46a9de428747ed588753b87defa901bd98feab1ed8b39c71371cfca8"
+    },
+    {
+      "path": "controllers/orders.py",
+      "lines": 23,
+      "empty": false,
+      "sha256": "50f74e506dd7c4c46a83f7c57a68234caa550d0b587f109ee8fc988492c60146"
+    },
+    {
+      "path": "controllers/products.py",
+      "lines": 37,
+      "empty": false,
+      "sha256": "1b61d5517d9db913bcfd15cae8a4ecbf61f0f9af03ac53e02e92391f029d5946"
+    },
+    {
+      "path": "controllers/users.py",
+      "lines": 24,
+      "empty": false,
+      "sha256": "b785235e2c45e3b9ce18e02e7b66149b25d71903f5c800676a752314327f758f"
+    },
+    {
+      "path": "database.py",
+      "lines": 36,
+      "empty": false,
+      "sha256": "304dbce325af153263735662c70bfd941e2a5a2cf6903eeacc20ea8bfd14191d"
+    },
+    {
+      "path": "errors.py",
+      "lines": 27,
+      "empty": false,
+      "sha256": "162e74159c1ec7e02fea1fff29cb630573722fc05ffd523c2526723551ff9a48"
+    },
+    {
+      "path": "models/__init__.py",
+      "lines": 0,
+      "empty": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "models/admin.py",
+      "lines": 18,
+      "empty": false,
+      "sha256": "8ee4e606076b66ae7256e8fbee496f6f4fd46d723957cdaf5fd8be0c8bc82f98"
+    },
+    {
+      "path": "models/orders.py",
+      "lines": 36,
+      "empty": false,
+      "sha256": "5c72b8904838fa3eef1fa6c5bb31c1f523bf32e1acc3a09be47e276ac47dc51f"
+    },
+    {
+      "path": "models/products.py",
+      "lines": 43,
+      "empty": false,
+      "sha256": "afe0d2be4823fad992516a3f626fd8daf80013755ffe69350975a5c41e18a776"
+    },
+    {
+      "path": "models/users.py",
+      "lines": 21,
+      "empty": false,
+      "sha256": "987292806dd7c0c7758c865be0f9c5dbba37be1dc5b504aaefff614b5abca73f"
+    },
+    {
+      "path": "policies.py",
+      "lines": 5,
+      "empty": false,
+      "sha256": "91603443f14f7b0e76713689e0691503024b1f9dd0226bb6f76c784e35987def"
+    },
+    {
+      "path": "routes/__init__.py",
+      "lines": 121,
+      "empty": false,
+      "sha256": "f0ad58a597a9692a01bd42d556aba20a87fefea19f44d2ac3c44c948b64e3fb0"
+    },
+    {
+      "path": "seed.py",
+      "lines": 16,
+      "empty": false,
+      "sha256": "c53985b5bd5eb24d0308cbea9b2ab88f144360b22477a78eb778ff5624a38c13"
+    },
+    {
+      "path": "services/__init__.py",
+      "lines": 0,
+      "empty": true,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "services/orders.py",
+      "lines": 51,
+      "empty": false,
+      "sha256": "7517fe737ef2c5b682ec60c1aedae4ce115fae881eae2f86a7dd666954030802"
+    },
+    {
+      "path": "services/reports.py",
+      "lines": 16,
+      "empty": false,
+      "sha256": "26b3b240eb2bb1067a29c27e8f60151c4334ec8e7df1d6022f0c3d79498a8d6f"
+    },
+    {
+      "path": "services/users.py",
+      "lines": 35,
+      "empty": false,
+      "sha256": "69343432f51d7009d494eb24abb063d2fe702968f07b5beb7a9f0728e3e4b7fc"
+    },
+    {
+      "path": "tests/test_regressions.py",
+      "lines": 147,
+      "empty": false,
+      "sha256": "7f152f2f7fb89ea0c7ebe9db6482c344e2c5c3e84021e2d792b3aab55d0455d5"
+    },
+    {
+      "path": "validators/__init__.py",
+      "lines": 62,
+      "empty": false,
+      "sha256": "9f9049aa0c6923bc3ed0a953a709bbc8e5a791b5374d75739a5f77f8094d33f8"
+    }
+  ]
+}

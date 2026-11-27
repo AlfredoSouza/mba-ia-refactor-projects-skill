@@ -1,0 +1,18 @@
+Command: python -X utf8 scripts/run-python-tests.py --project 3
+test_authentication_required_on_every_protected_contract (test_regressions.TaskRegressionTests.test_authentication_required_on_every_protected_contract) ... ok
+test_factory_isolation_errors_and_fake_notifications (test_regressions.TaskRegressionTests.test_factory_isolation_errors_and_fake_notifications) ... ok
+test_md5_transition_and_no_hash_in_responses (test_regressions.TaskRegressionTests.test_md5_transition_and_no_hash_in_responses) ... ok
+test_overdue_consistency_without_deprecated_calls (test_regressions.TaskRegressionTests.test_overdue_consistency_without_deprecated_calls) ... ok
+test_ownership_filters_and_role_boundaries (test_regressions.TaskRegressionTests.test_ownership_filters_and_role_boundaries) ... ok
+test_query_counts_remain_constant (test_regressions.TaskRegressionTests.test_query_counts_remain_constant) ... ok
+test_sql_failure_rolls_back_multi_entity_delete (test_regressions.TaskRegressionTests.test_sql_failure_rolls_back_multi_entity_delete) ... [2026-11-27 20:22:46,639] ERROR in errors: Request failed: RuntimeError
+ok
+test_token_expiry_tamper_password_revocation_and_disabled_user (test_regressions.TaskRegressionTests.test_token_expiry_tamper_password_revocation_and_disabled_user) ... ok
+test_types_enums_limits_and_dates (test_regressions.TaskRegressionTests.test_types_enums_limits_and_dates) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 18.994s
+
+OK
+
+Exit code: 0

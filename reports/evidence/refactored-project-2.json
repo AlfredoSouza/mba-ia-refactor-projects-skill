@@ -1,0 +1,55 @@
+{
+  "project": "ecommerce-api-legacy",
+  "mode": "refactored",
+  "boot": "real HTTP on loopback",
+  "contracts": 3,
+  "requests": [
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "status": 200,
+      "response": {
+        "msg": "Sucesso",
+        "enrollment_id": 2
+      }
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "status": 400,
+      "response": "Pagamento recusado"
+    },
+    {
+      "method": "POST",
+      "path": "/api/checkout",
+      "status": 404,
+      "response": "Curso não encontrado"
+    },
+    {
+      "method": "GET",
+      "path": "/api/admin/financial-report",
+      "status": 200,
+      "response": [
+        {
+          "course": "Clean Architecture",
+          "revenue": 1994,
+          "students": [
+            {
+              "student": "Leonan",
+              "paid": 997
+            },
+            {
+              "student": "Test Buyer",
+              "paid": 997
+            }
+          ]
+        },
+        {
+          "course": "Docker",
+          "revenue": 0,
+          "students": []
+        }
+      ]
+    }
+  ]
+}

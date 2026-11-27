@@ -1,0 +1,98 @@
+{
+  "project": "task-manager-api",
+  "base_commit": "6d1ce6248c3e956801010a89d8bdaab48029bf30",
+  "source_files": 15,
+  "physical_lines": 1158,
+  "files": [
+    {
+      "path": "app.py",
+      "lines": 34,
+      "empty": false,
+      "sha256": "a28ac584fb04b9a74d193e812dfed9e8178a4546f3afd8755d4fdc72a7e797fa"
+    },
+    {
+      "path": "database.py",
+      "lines": 3,
+      "empty": false,
+      "sha256": "5f9ab7b94bdecc149ae3bb18ba50d60b07462c4c41a3a18809adfd43f089a89c"
+    },
+    {
+      "path": "models/__init__.py",
+      "lines": 3,
+      "empty": false,
+      "sha256": "89d61649a4486ec71bbf6292b34a39bf204490005a0672d9bd6329ecba2cb1ed"
+    },
+    {
+      "path": "models/category.py",
+      "lines": 21,
+      "empty": false,
+      "sha256": "8df4c96dfcb1b3aa6be86ffae32168aeec431f58927622490e744af449b0d1f4"
+    },
+    {
+      "path": "models/task.py",
+      "lines": 60,
+      "empty": false,
+      "sha256": "eb120e934f34488dd1cc1fd40a41e31d4fb2c0a0e4ba8d9e4c70c7d90f9c0a04"
+    },
+    {
+      "path": "models/user.py",
+      "lines": 38,
+      "empty": false,
+      "sha256": "e689d4337dad4c4327a58327718687a46ef49c0ee934fafb109dab51ce4667ec"
+    },
+    {
+      "path": "routes/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "routes/report_routes.py",
+      "lines": 223,
+      "empty": false,
+      "sha256": "2a5f9fa1a15a3e1520e4e8ed722f83ef233a261a40c15b0f057c4ae3679bd341"
+    },
+    {
+      "path": "routes/task_routes.py",
+      "lines": 299,
+      "empty": false,
+      "sha256": "3e7ae78b93f29baef102d1ff5a74d3dabe39c827c6a6a33c1dff2098c46cf89b"
+    },
+    {
+      "path": "routes/user_routes.py",
+      "lines": 211,
+      "empty": false,
+      "sha256": "ffb128db5f89a8276cf1561d6d529d377127c6a331c7bf263361126eed46a20c"
+    },
+    {
+      "path": "seed.py",
+      "lines": 99,
+      "empty": false,
+      "sha256": "57986fdf9dfa0b47edb40f0919f0f6d4c1ab5c4bc2fb72689176262cb34881c6"
+    },
+    {
+      "path": "services/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "services/notification_service.py",
+      "lines": 48,
+      "empty": false,
+      "sha256": "1c5f6b74cd562eb5a6e8c06b66c836ba7692ade1aa15c04d44ffa331fdea34e8"
+    },
+    {
+      "path": "utils/__init__.py",
+      "lines": 1,
+      "empty": true,
+      "sha256": "7eb70257593da06f682a3ddda54a9d260d4fc514f645237f5ca74b08f8da61a6"
+    },
+    {
+      "path": "utils/helpers.py",
+      "lines": 116,
+      "empty": false,
+      "sha256": "62f0e0a67f873022741bde69888ac66da0ec9397010c254ce83446d6d52f1810"
+    }
+  ]
+}
